@@ -69,3 +69,6 @@ body:not(.home) #nav a{position:relative;font-size:clamp(32px,4.5vw,68px);line-h
  #nav .hero-slide[data-image="products"]{background-position:right center}
 }
 @media(prefers-reduced-motion:reduce){body:not(.home) #nav .hero-slide,body:not(.home) #nav a{transition:none}}
+
+/* Founder profile links */
+.founders .portrait-link{display:block;width:min(100%,240px);border-radius:50%;overflow:hidden;transition:opacity 200ms ease,box-shadow 200ms ease}.founders .portrait{border-radius:50%;filter:none;width:100%;height:auto;aspect-ratio:1;object-fit:cover}.founders .portrait-link:hover{opacity:.88;box-shadow:0 0 0 2px #83bdb1}.founders .portrait-link:focus-visible{outline:2px solid #91ded2;outline-offset:6px}
